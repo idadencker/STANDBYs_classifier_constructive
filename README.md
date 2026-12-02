@@ -1,5 +1,7 @@
 # Supplementary material for STANDBY's multilingual classifier for constructive speech, hateful speech, and agreement in text
 
+[Dencker, I., Karg, S., & Enevoldsen, K. (2026). Joint Detection of Constructive Speech, Hate Speech and Agreement in Online Conversations. arXiv preprint arXiv:2611.32889.](https://arxiv.org/abs/2611.32889)
+
 ## Content
 The repository contains:
 1) Code for training the models
